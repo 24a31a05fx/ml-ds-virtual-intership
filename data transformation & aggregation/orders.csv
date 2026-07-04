@@ -1,0 +1,16 @@
+OrderID,CustomerID,Product,Category,Price,Quantity
+1,101,Laptop,Electronics,1200,1
+2,102,Keyboard,Electronics,75,2
+3,101,Mouse,Electronics,25,3
+4,103,Monitor,Electronics,300,1
+5,104,Webcam,Electronics,50,1
+6,105,Desk,Furniture,150,1
+7,101,Charger,Electronics,30,2
+8,106,Chair,Furniture,200,1
+9,107,Lamp,Home Goods,40,5
+10,108,Notebook,Office Supplies,10,10
+11,103,Pen,Office Supplies,5,20
+12,109,Tablet,Electronics,400,1
+13,110,Phone,Electronics,800,1
+14,102,Mousepad,Electronics,15,1
+15,107,Stapler,Office Supplies,8,5
